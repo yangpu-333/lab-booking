@@ -1,0 +1,10 @@
+/build/
+*.class
+*.bak
+*.bak.tmp
+*.zip
+__pycache__/
+*.py[cod]
+.env
+.env.*
+~$*

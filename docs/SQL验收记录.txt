@@ -1,0 +1,22 @@
+PASS duplicate request blocked [SQL 50108]
+PASS student cannot approve [SQL 50111]
+PASS two concurrent approvals: one success, one conflict
+PASS only one occupied slot
+PASS losing transaction has no review row
+PASS trigger records exactly one approval by reviewer
+PASS approved reservation blocks maintenance [SQL 50119]
+PASS availability hides maintenance
+PASS maintenance blocks reservation [SQL 50107]
+PASS closing work order releases slot
+PASS referenced slot cannot move [SQL 50101]
+PASS overlapping open slots rejected [SQL 50102]
+PASS completion persists actual minutes
+PASS reader view hides other users
+PASS reader cannot inspect credential table [SQL 229]
+PASS reader cannot execute approval [SQL 229]
+PASS reader cannot apply as another user [SQL 50104]
+PASS manager cannot operate another lab [SQL 50111]
+PASS service cannot directly edit bookings [SQL 229]
+PASS auditor may view event log
+PASS auditor cannot edit event log [SQL 229]
+21 checks passed. Test instrument and test events removed.
